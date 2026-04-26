@@ -6194,6 +6194,7 @@ dependencies = [
  "yazi-shared",
  "yazi-shim",
  "yazi-term",
+ "yazi-tty",
  "yazi-vfs",
  "yazi-widgets",
 ]

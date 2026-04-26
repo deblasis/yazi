@@ -46,6 +46,9 @@ pub fn compose(
 			// Process
 			b"proc_info" => Utils::proc_info(lua)?,
 
+			// Query terminal
+			b"query_terminal" => Utils::query_terminal(lua)?,
+
 			// Spot
 			b"spot_table" => Utils::spot_table(lua)?,
 			b"spot_widgets" => Utils::spot_widgets(lua)?,
